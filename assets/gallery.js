@@ -113,106 +113,92 @@ const galleries = {
        },
     ],
   },
+  
+  
+  
+  
+  
+  
 
-  /* ========================================================
-     CORPORATE
-     Folder: assets/corporate_pics/
-     ======================================================== */
+/* ========================================================
+   MUSIC
+   Folder: assets/music_pics/
+   ======================================================== */
 
-  corporate: {
-    title: "Corporate",
+ music: {
 
-    description:
-      "Brand photography, professional portraits and visual content created for businesses.",
-    media: [
-      {
-        type: "image",
-        src: "./assets/new-rituals.jpg",
-        alt: "New Rituals brand photography",
-        caption: "Brand photography",
-      },
+  title: "Music",
 
-      // Add more New Rituals media here:
-       {
-         type: "image",
-         src: "./assets/corporate_pics/DSC05402.jpg",
-         alt: "Corporate",
-         caption: "SIALPARIS",
-       },
-              {
-         type: "image",
-         src: "./assets/corporate_pics/DSC05402.jpg",
-         alt: "Corporate",
-         caption: "SIALPARIS",
-       },
-              {
-         type: "image",
-         src: "./assets/corporate_pics/DSC05402.jpg",
-         alt: "Corporate",
-         caption: "SIALPARIS",
-       },
-              {
-         type: "image",
-         src: "./assets/corporate_pics/DSC05402.jpg",
-         alt: "Corporate",
-         caption: "SIALPARIS",
-       },
-       {
-         type: "image",
-         src: "./assets/corporate_pics/DSC05412.jpg",
-         alt: "Corporate",
-         caption: "SIALPARIS",
-       },
-              {
-         type: "image",
-         src: "./assets/corporate_pics/DSC05421.jpg",
-         alt: "Corporate",
-         caption: "SIALPARIS",
-       },
-              {
-         type: "image",
-         src: "./assets/corporate_pics/DSC05446.jpg",
-         alt: "Corporate",
-         caption: "SIALPARIS",
-       },
-              {
-         type: "image",
-         src: "./assets/corporate_pics/DSC05508.jpg",
-         alt: "Corporate",
-         caption: "SIALPARIS",
-       },
-       {
-         type: "image",
-         src: "./assets/corporate_pics/DSC05515.jpg",
-         alt: "Corporate",
-         caption: "SIALPARIS",
-       },
-       {
-         type: "image",
-         src: "./assets/corporate_pics/DSC05562.jpg",
-         alt: "Corporate",
-         caption: "SIALPARIS",
-       },
-       {
-         type: "image",
-         src: "./assets/corporate_pics/DSC05565.jpg",
-         alt: "Corporate",
-         caption: "",
-       },
-       {
-         type: "image",
-         src: "./assets/corporate_pics/DSC05568.jpg",
-         alt: "Corporate",
-         caption: "",
-       },
-       {
-         type: "image",
-         src: "./assets/corporate_pics/DSC055610.jpg",
-         alt: "Corporate",
-         caption: "",
-       },
-    ],
-  },
+  description:
+    "DJ sets, live sessions and music culture by Homesick Creative.",
+
+  media: [
+
+    // PHOTOGRAPHS
+
+    {
+      type: "image",
+      src: "./assets/music_pics/photos/sambapic.png",
+      alt: "Homesick Creative",
+      caption: "Behind the decks for samba",
+    },
+
+    {
+      type: "image",
+      src: "./assets/music_pics/photos/fdlm1.JPG",
+      alt: "DJ session",
+      caption: "Homesick Sessions",
+    },
+    
+    
+    {
+      type: "image",
+      src: "./assets/music_pics/photos/afrohouse.png",
+      alt: "DJ session",
+      caption: "Homesick Sessions",
+    },
+
+
+
+    {
+      type: "image",
+      src: "./assets/music_pics/photos/fdlm2.JPG",
+      alt: "DJ session",
+      caption: "Homesick Sessions",
+    },
+
+
+    // VIDEOS
+
+    {
+      type: "video",
+      src: "./assets/music_pics/videos/sambavid.mp4",
+      caption: "Samba",
+      size: "wide",
+    },
+    
+    {
+      type: "video",
+      src: "./assets/music_pics/videos/josueb2b.mp4",
+      caption: "Sounding like home",
+      size: "wide",
+    },
+
+
+    {
+      type: "video",
+      src: "./assets/music_pics/videos/romainville.MOV",
+      caption: "chill vibes",
+      size: "wide",
+    },
+
+
+  ],
+
+},
+
+
+
 
   /* ========================================================
      LIFESTYLE

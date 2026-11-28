@@ -6,7 +6,6 @@
    04. Homepage video hero
    05. Animated banner
    06. Selected work
-   07. Gallery lightbox
    08. Services
    09. Packages
    10. Contact form
@@ -475,137 +474,6 @@ body:has(.video-hero) .theme-toggle, .about-page .theme-toggle {
   background-image: url("./island-frequency.png");
 }
 
-/* ==========================================================
-   07. Gallery lightbox
-   ========================================================== */
-.gallery {
-  position: fixed;
-  inset: 0;
-  z-index: 100;
-  display: grid;
-  place-items: center;
-  padding: 2vw;
-  visibility: hidden;
-  opacity: 0;
-  transition: opacity .25s ease, visibility .25s ease;
-}
-
-.gallery.open {
-  visibility: visible;
-  opacity: 1;
-}
-
-.gallery-backdrop {
-  position: absolute;
-  inset: 0;
-  background: rgba(0, 0, 0, .82);
-  backdrop-filter: blur(8px);
-}
-
-.gallery-panel {
-  position: relative;
-  width: min(1380px, 100%);
-  height: min(900px, 94vh);
-  display: grid;
-  grid-template-rows: auto minmax(0, 1fr) auto;
-  background: var(--paper);
-  padding: 1.5rem;
-}
-
-.gallery-header,
-.gallery-footer {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 2rem;
-}
-
-.gallery-header {
-  padding-bottom: 1rem;
-}
-
-.gallery-header .eyebrow {
-  margin: 0 0 .25rem;
-  color: #6a6a66;
-}
-
-.gallery-header h2 {
-  margin: 0;
-  font: 400 clamp(2rem, 4vw, 4rem)/1 var(--serif);
-}
-
-.gallery-close,
-.gallery-arrow {
-  border: 0;
-  background: transparent;
-  color: inherit;
-  cursor: pointer;
-}
-
-.gallery-close {
-  font: 300 2.8rem/1 var(--sans);
-}
-
-.gallery-stage {
-  min-height: 0;
-  display: grid;
-  grid-template-columns: 4rem minmax(0, 1fr) 4rem;
-  align-items: center;
-  background: #0d0d0d;
-}
-
-.gallery-media {
-  min-width: 0;
-  height: 100%;
-  display: grid;
-  place-items: center;
-  overflow: hidden;
-}
-
-.gallery-media img,
-.gallery-media video {
-  display: block;
-  max-width: 100%;
-  max-height: 100%;
-  width: auto;
-  height: auto;
-  object-fit: contain;
-}
-
-.gallery-media video {
-  width: 100%;
-  height: 100%;
-}
-
-.gallery-arrow {
-  align-self: stretch;
-  color: white;
-  font-size: 1.8rem;
-  transition: background .2s ease;
-}
-
-.gallery-arrow:hover {
-  background: rgba(255, 255, 255, .12);
-}
-
-.gallery-footer {
-  min-height: 3rem;
-  padding-top: 1rem;
-  font-size: .85rem;
-}
-
-.gallery-footer p {
-  margin: 0;
-}
-
-.gallery-count {
-  color: #6a6a66;
-  white-space: nowrap;
-}
-
-body.gallery-open {
-  overflow: hidden;
-}
 
 /* ==========================================================
    08. Services
@@ -885,348 +753,6 @@ footer {
   border-top: 1px solid var(--line);
 }
 
-.gallery-header {
-  padding-bottom: 1rem;
-}
-
-.gallery-header .eyebrow {
-  margin: 0 0 .25rem;
-  color: #6a6a66;
-}
-
-.gallery-header h2 {
-  margin: 0;
-  font: 400 clamp(2rem, 4vw, 4rem)/1 var(--serif);
-}
-
-.gallery-close,
-.gallery-arrow {
-  border: 0;
-  background: transparent;
-  color: inherit;
-  cursor: pointer;
-}
-
-.gallery-close {
-  font: 300 2.8rem/1 var(--sans);
-}
-
-.gallery-stage {
-  min-height: 0;
-  display: grid;
-  grid-template-columns: 4rem minmax(0, 1fr) 4rem;
-  align-items: center;
-  background: #0d0d0d;
-}
-
-.gallery-media {
-  min-width: 0;
-  height: 100%;
-  display: grid;
-  place-items: center;
-  overflow: hidden;
-}
-
-.gallery-media img,
-.gallery-media video {
-  display: block;
-  max-width: 100%;
-  max-height: 100%;
-  width: auto;
-  height: auto;
-  object-fit: contain;
-}
-
-.gallery-media video {
-  width: 100%;
-  height: 100%;
-}
-
-.gallery-arrow {
-  align-self: stretch;
-  color: white;
-  font-size: 1.8rem;
-  transition: background .2s ease;
-}
-
-.gallery-arrow:hover {
-  background: rgba(255, 255, 255, .12);
-}
-
-.gallery-footer {
-  min-height: 3rem;
-  padding-top: 1rem;
-  font-size: .85rem;
-}
-
-.gallery-footer p {
-  margin: 0;
-}
-
-.gallery-count {
-  color: #6a6a66;
-  white-space: nowrap;
-}
-
-body.gallery-open {
-  overflow: hidden;
-}
-
-.services {
-  background: #111;
-  color: white;
-  padding: 8rem 3vw;
-  display: grid;
-  grid-template-columns: .72fr 1.28fr;
-  gap: 6vw;
-}
-
-.services h2 {
-  font: 400 clamp(4rem, 7vw, 7.5rem)/.88 var(--serif);
-  letter-spacing: -.04em;
-  margin: 2rem 0;
-}
-
-.services ol {
-  list-style: none;
-  margin: 0;
-  padding: 0;
-}
-
-.services li {
-  display: grid;
-  grid-template-columns: 3rem 1fr 1.3fr;
-  gap: 1rem;
-  align-items: start;
-  padding: 2rem 0;
-  border-top: 1px solid #454545;
-}
-
-.services li:last-child {
-  border-bottom: 1px solid #454545;
-}
-
-.services li span {
-  color: #888;
-}
-
-.services h3 {
-  font: 400 2rem var(--serif);
-  margin: 0;
-}
-
-.services li p {
-  color: #bdbdb8;
-  line-height: 1.5;
-  margin: 0;
-}
-
-.packages-head {
-  display: flex;
-  justify-content: space-between;
-  align-items: end;
-  margin-bottom: 4rem;
-}
-
-.packages-head h2 {
-  font-size: clamp(4rem, 7vw, 7rem);
-  margin: 1.5rem 0 0;
-}
-
-.packages-head>p {
-  max-width: 28rem;
-  line-height: 1.6;
-}
-
-.package-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-}
-
-.package-card {
-  border: 1px solid var(--line);
-  padding: 2rem;
-  min-height: 580px;
-  display: flex;
-  flex-direction: column;
-  position: relative;
-}
-
-.package-card+.package-card {
-  border-left: 0;
-}
-
-.package-card.featured {
-  background: #fff;
-}
-
-.package-card.dark {
-  background: #111;
-  color: white;
-  border-color: #111;
-}
-
-.package-card .tag {
-  position: absolute;
-  top: 0;
-  right: 0;
-  background: var(--blue);
-  color: #fff;
-  margin: 0;
-  padding: .5rem .8rem;
-  text-transform: uppercase;
-  font-size: .64rem;
-  letter-spacing: .1em;
-}
-
-.number {
-  font-size: .75rem;
-  color: #888;
-}
-
-.package-card h3 {
-  font: 400 2.65rem var(--serif);
-  margin: 3rem 0 .5rem;
-}
-
-.price {
-  font-size: 1.15rem;
-  font-weight: 600;
-}
-
-.best-for {
-  line-height: 1.5;
-  color: #686864;
-  min-height: 3rem;
-}
-
-.dark .best-for {
-  color: #aaa;
-}
-
-.package-card ul {
-  list-style: none;
-  padding: 1.5rem 0;
-  margin: 1rem 0 auto;
-  border-top: 1px solid var(--line);
-}
-
-.package-card li {
-  padding: .65rem 0;
-}
-
-.package-card li:before {
-  content: '—';
-  margin-right: .7rem;
-  color: var(--blue);
-}
-
-.package-card>a {
-  border-top: 1px solid;
-  padding-top: 1.2rem;
-  font-weight: 600;
-  display: flex;
-  justify-content: space-between;
-}
-
-.pricing-note {
-  text-align: center;
-  margin-top: 2.3rem;
-  color: #666;
-}
-
-.pricing-note a {
-  color: #111;
-  border-bottom: 1px solid;
-}
-
-.contact {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 8vw;
-  padding: 9rem 3vw;
-  background: #214ee9;
-  color: white;
-}
-
-.contact h2 {
-  font-size: clamp(4rem, 7vw, 7.5rem);
-  margin: 2rem 0;
-}
-
-.contact h2 em {
-  color: white;
-}
-
-.contact-copy>p {
-  line-height: 1.6;
-  max-width: 32rem;
-}
-
-.contact-links {
-  display: flex;
-  gap: 2rem;
-  margin-top: 3rem;
-}
-
-.contact-links a {
-  border-bottom: 1px solid;
-}
-
-form {
-  background: white;
-  color: #111;
-  padding: 2.5rem;
-  align-self: start;
-}
-
-label {
-  display: block;
-  font-size: .72rem;
-  text-transform: uppercase;
-  letter-spacing: .1em;
-  margin-bottom: 1.4rem;
-}
-
-input, select, textarea {
-  display: block;
-  width: 100%;
-  border: 0;
-  border-bottom: 1px solid #aaa;
-  background: white;
-  border-radius: 0;
-  padding: .8rem 0;
-  font: 400 1rem var(--sans);
-  margin-top: .25rem;
-  color: #111;
-}
-
-textarea {
-  resize: vertical;
-}
-
-input:focus, select:focus, textarea:focus {
-  outline: 0;
-  border-color: var(--blue);
-}
-
-form button {
-  width: 100%;
-  border: 0;
-  background: #111;
-  color: #fff;
-  padding: 1.1rem;
-  display: flex;
-  justify-content: space-between;
-  font: 600 .95rem var(--sans);
-  cursor: pointer;
-}
-
-.form-status {
-  font-size: .85rem;
-  margin-bottom: 0;
-  color: #385044;
-}
 
 footer p:last-child {
   text-align: right;
@@ -1729,23 +1255,6 @@ body.dark-mode .menu-toggle {
     transform: none;
   }
   
-  .gallery {
-    padding: 0;
-  }
-  
-  .gallery-panel {
-    width: 100%;
-    height: 100dvh;
-    padding: 1rem;
-  }
-  
-  .gallery-stage {
-    grid-template-columns: 3rem minmax(0, 1fr) 3rem;
-  }
-  
-  .gallery-header h2 {
-    font-size: 2.2rem;
-  }
   
   .services {
     grid-template-columns: 1fr;
@@ -1898,5 +1407,81 @@ body.dark-mode .menu-toggle {
   
   .marquee div {
     animation: none;
+  }
+}
+
+/* ==========================================================
+   Music portfolio and gallery refinements
+   ========================================================== */
+
+/* ==========================================================
+   MUSIC PORTFOLIO CARD
+   ========================================================== */
+
+.music-cover {
+  background-image: url("./music_pics/musichero.jpg");
+  background-size: cover;
+  background-position: center top;
+  background-repeat: no-repeat;
+}
+.gallery-empty {
+  grid-column: 1 / -1;
+  padding: 3rem 0;
+  color: var(--ink);
+  opacity: .7;
+}
+
+body.dark-mode .gallery-error p {
+  color: #aaa;
+}
+
+body.dark-mode .form-status {
+  color: #a5cdb5;
+}
+
+/* Gallery navigation and media on smaller screens */
+
+@media (max-width: 800px) {
+  .gallery-page {
+    padding: 4rem 5vw 5rem;
+  }
+
+  .gallery-page-header {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    margin-bottom: 3rem;
+  }
+
+  .gallery-page-header h1 {
+    font-size: clamp(3.5rem, 12vw, 6rem);
+    overflow-wrap: anywhere;
+  }
+
+  .media-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 2rem;
+  }
+
+  .gallery-header-actions {
+    gap: .75rem;
+  }
+
+  .gallery-header-actions .gallery-back-link {
+    font-size: .75rem;
+  }
+}
+
+@media (max-width: 400px) {
+  .site-header:has(.gallery-header-actions) .site-logo {
+    width: 85px;
+  }
+
+  .gallery-header-actions {
+    gap: .5rem;
+  }
+
+  .gallery-header-actions .theme-toggle {
+    width: 34px;
+    height: 34px;
   }
 }

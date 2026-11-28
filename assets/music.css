@@ -1,0 +1,217 @@
+/* MUSIC — uses the shared Homesick theme variables */
+.music-hero {
+  min-height: 65vh;
+  padding: clamp(3rem,8vw,8rem) 5vw;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  color: white;
+  background: linear-gradient(90deg,#000b,#0004),url("./music_pics/music-cover.jpg") center/cover,#161616;
+}
+
+.music-hero h1 {
+  font: 600 clamp(2.75rem,17vw,17rem)/.85 var(--sans);
+  letter-spacing: -.08em;
+  margin: 1rem 0;
+}
+
+.music-hero h1 span {
+  color: #7794ff;
+}
+
+.music-hero > p:not(.eyebrow) {
+  font-size: clamp(1.2rem,2.5vw,2rem);
+}
+
+.music-section {
+  padding: clamp(3rem,8vw,8rem) 5vw;
+  border-bottom: 1px solid var(--line);
+  scroll-margin-top: 86px;
+}
+
+.music-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: start;
+  gap: 2rem;
+  margin-bottom: 3rem;
+}
+
+.music-heading h2,.music-contact h2 {
+  font: 400 clamp(3rem,7vw,7rem)/.95 var(--serif);
+  letter-spacing: -.04em;
+  margin: 0;
+}
+
+.music-session-card {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  gap: 3rem;
+  align-items: center;
+}
+
+.music-session-image {
+  min-height: 260px;
+  aspect-ratio: 16/10;
+  background: url("./music_pics/music-cover.jpg") center/cover,linear-gradient(135deg,#252525,#214ee9);
+}
+
+.music-session-card h3,.music-artist h3 {
+  font: 400 clamp(2.5rem,5vw,5rem)/1 var(--serif);
+  margin: 0;
+}
+
+.music-mix {
+  display: grid;
+  grid-template-columns: 3rem minmax(0, 1fr) auto;
+  gap: 1.5rem;
+  align-items: center;
+  padding: 1.6rem 0;
+  border-top: 1px solid var(--line);
+}
+
+.music-mix h3 {
+  font: 400 clamp(1.8rem,4vw,3rem)/1 var(--serif);
+  margin: 0 0 .5rem;
+}
+
+.music-mix p {
+  margin: 0;
+}
+
+.music-mix-status {
+  font-size: .8rem;
+  opacity: .75;
+}
+
+.music-contact {
+  padding: clamp(4rem,9vw,9rem) 5vw;
+  background: #111;
+  color: white;
+}
+
+.music-contact h2 {
+  margin: 1.5rem 0 2rem;
+}
+
+.music-contact h2 em {
+  color: #9db0ff;
+}
+
+.music-page.dark-mode .music-heading em {
+  color: #9db0ff;
+}
+
+@media (max-width:800px) {
+  .music-heading {
+    display: block;
+  }
+
+  .music-heading h2 {
+    margin-top: 1rem;
+  }
+
+  .music-session-card {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .music-mix {
+    grid-template-columns: 2rem minmax(0, 1fr);
+    gap: 1rem;
+  }
+
+  .music-mix > :last-child {
+    grid-column: 2;
+    justify-self: start;
+  }
+
+}
+
+/* ==========================================================
+   01. MUSIC HERO
+   Full Homesick Creative press kit
+   ========================================================== */
+
+.music-hero {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 3rem 5vw;
+  background: var(--paper);
+}
+
+.music-hero-image {
+  display: block;
+  width: 100%;
+  max-width: 1000px;
+  height: auto;
+  object-fit: contain;
+}
+
+
+/* ==========================================================
+   MUSIC HERO — MOBILE
+   ========================================================== */
+
+@media (max-width: 800px) {
+
+  .music-hero {
+    padding: 0;
+  }
+
+  .music-hero-image {
+    width: 100%;
+    max-width: none;
+    height: auto;
+  }
+
+}
+
+
+
+/* ==========================================================
+   FEATURED MUSIC GALLERY
+   ========================================================== */
+
+.music-featured-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+
+
+/* Photographs */
+
+.music-featured-grid img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+}
+
+
+/* Videos */
+
+.music-featured-grid video {
+  display: block;
+  width: 100%;
+  grid-column: 1 / -1;
+  aspect-ratio: 16 / 9;
+  object-fit: contain;
+  background: #111;
+}
+
+
+/* Mobile responsiveness */
+
+@media (max-width: 800px) {
+
+  .music-featured-grid {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+}
