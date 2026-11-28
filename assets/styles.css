@@ -1543,3 +1543,42 @@ body.dark-mode .form-status {
   }
 
 }
+
+
+
+/* ==========================================================
+   MOBILE NAVIGATION — FROSTED GLASS EFFECT
+   ========================================================== */
+
+@media (max-width: 800px) {
+
+  .site-header nav,
+  body:has(.video-hero) .site-header nav,
+  .about-page .site-header nav,
+  .music-page .site-header nav {
+
+    /* Transparent dark background */
+    background: rgba(15, 15, 15, 0.35);
+
+    /* Frosted glass effect */
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+
+    /* White navigation text */
+    color: #fff;
+
+    /* Subtle bottom border */
+    border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+  }
+
+  .site-header nav .theme-toggle {
+    color: #fff;
+    border-color: rgba(255, 255, 255, 0.4);
+  }
+
+  .site-header nav .nav-cta {
+    background: rgba(255, 255, 255, 0.9);
+    color: #111;
+  }
+
+}
