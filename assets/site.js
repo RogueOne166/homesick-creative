@@ -181,3 +181,40 @@ ${formData.get("details")}`;
   });
 
 }
+
+
+
+/* ==========================================================
+   PORTFOLIO SCROLL ANIMATIONS
+   ========================================================== */
+
+const portfolioProjects = document.querySelectorAll(
+  ".work-grid .project"
+);
+
+if (
+  "IntersectionObserver" in window &&
+  !window.matchMedia("(prefers-reduced-motion: reduce)").matches
+) {
+  const portfolioObserver = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+
+        if (entry.isIntersecting) {
+          entry.target.classList.add("visible");
+
+          portfolioObserver.unobserve(entry.target);
+        }
+
+      });
+    },
+    {
+      threshold: 0.15
+    }
+  );
+
+  portfolioProjects.forEach((project) => {
+    project.classList.add("reveal-ready");
+    portfolioObserver.observe(project);
+  });
+}

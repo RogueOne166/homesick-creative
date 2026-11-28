@@ -1582,3 +1582,177 @@ body.dark-mode .form-status {
   }
 
 }
+
+
+
+
+/* ==========================================================
+   INTERACTIVE PORTFOLIO
+   ========================================================== */
+
+.project .visual {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+}
+
+/* Create a separate animated image layer */
+.project .visual::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+
+  background-image: inherit;
+  background-size: inherit;
+  background-position: inherit;
+  background-repeat: no-repeat;
+
+  transition: transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+  z-index: -1;
+}
+
+/* Smooth zoom */
+@media (hover: hover) {
+  .project:hover .visual::before {
+    transform: scale(1.07);
+  }
+}
+
+
+/* Frosted glass gallery button */
+
+.project .view-project {
+  right: 20px;
+  bottom: 20px;
+  z-index: 2;
+
+  padding: 14px 22px;
+  border-radius: 100px;
+
+  background: rgba(255, 255, 255, 0.18);
+  backdrop-filter: blur(15px);
+  -webkit-backdrop-filter: blur(15px);
+
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  color: #fff;
+
+  font-size: 0.75rem;
+  letter-spacing: 0.08em;
+
+  opacity: 0;
+  transform: translateY(15px);
+
+  transition:
+    opacity 0.4s ease,
+    transform 0.4s ease,
+    background 0.3s ease;
+}
+
+.project:hover .view-project,
+.project:focus-visible .view-project {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.project .view-project:hover {
+  background: rgba(255, 255, 255, 0.35);
+}
+
+
+/* Project titles */
+
+.project p {
+  align-items: center;
+  margin-top: 16px;
+}
+
+.project p b {
+  font-size: 1.2rem;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+/* Animated arrow */
+
+.project p b::after {
+  content: "↗";
+  display: inline-block;
+  margin-left: 12px;
+
+  opacity: 0;
+  transform: translate(-8px, 5px);
+
+  transition: opacity 0.3s ease,
+              transform 0.3s ease;
+}
+
+.project:hover p b::after,
+.project:focus-visible p b::after {
+  opacity: 1;
+  transform: translate(0, 0);
+}
+
+.project:hover p b {
+  color: var(--blue);
+}
+
+
+
+/* ==========================================================
+   PORTFOLIO SCROLL REVEAL
+   ========================================================== */
+
+.project.reveal-ready {
+  opacity: 0;
+  transform: translateY(40px);
+
+  transition:
+    opacity 0.9s ease,
+    transform 0.9s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.project.reveal-ready.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.project:nth-child(2) {
+  transition-delay: 0.12s;
+}
+
+.project:nth-child(3) {
+  transition-delay: 0.24s;
+}
+
+
+
+@media (hover: none), (max-width: 800px) {
+
+  .project .view-project {
+    opacity: 1;
+    transform: none;
+  }
+
+  .project p b::after {
+    opacity: 1;
+    transform: none;
+  }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+  .project,
+  .project .visual::before,
+  .project .view-project,
+  .project p b::after {
+    transition: none;
+    transform: none;
+  }
+
+  .project.reveal-ready {
+    opacity: 1;
+  }
+
+}
+
