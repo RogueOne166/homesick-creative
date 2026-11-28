@@ -1485,3 +1485,61 @@ body.dark-mode .form-status {
     height: 34px;
   }
 }
+
+/* ==========================================================
+   MOBILE NAVIGATION FIX
+   ========================================================== */
+
+@media (max-width: 800px) {
+
+  .site-header {
+    z-index: 1000;
+    overflow: visible;
+  }
+
+  .menu-toggle {
+    display: block;
+    position: relative;
+    z-index: 1002;
+    pointer-events: auto;
+    padding: 12px 16px;
+    cursor: pointer;
+  }
+
+  .site-header nav {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    width: 100%;
+    z-index: 1001;
+
+    background: var(--paper);
+    color: var(--ink);
+
+    padding: 24px;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 20px;
+
+    max-height: calc(100dvh - 72px);
+    overflow-y: auto;
+
+    border-bottom: 1px solid var(--line);
+  }
+
+  .site-header nav.open {
+    display: flex;
+  }
+
+  .site-header nav a {
+    padding: 10px 0;
+  }
+
+  .site-header nav .nav-cta {
+    padding: 14px 20px;
+    text-align: center;
+  }
+
+}

@@ -120,7 +120,7 @@ if (themeButton) {
    ========================================================== */
 
 const packageSelect = document.querySelector("#package-select");
-const packageLinks = document.querySelectorAll("[data-package"]);
+const packageLinks = document.querySelectorAll("[data-package]");
 
 if (packageSelect) {
 
