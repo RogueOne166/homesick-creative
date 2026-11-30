@@ -39,9 +39,16 @@
      03. Automatically open the popup
      ========================================================== */
 
-  setTimeout(() => {
-  	dialog.showModal();
-  }, 1200);
+  
+  
+  if(!sessionStorage.getItem('presaleShown')) {
+  
+	  setTimeout(() => {
+	  	dialog.showModal();
+	  	sessionStorage.setItem('presaleShown', 'true');
+	  }, 1200);
+  }
+	  
 
 
   /* ==========================================================
