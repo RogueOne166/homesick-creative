@@ -9,6 +9,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="./assets/styles.css" />
+  <link rel="stylesheet" href="./assets/presale.css">
 </head>
 <body>
 <header class="site-header">
@@ -228,5 +229,19 @@
     <p>© 2026 Homesick Creative</p>
   </footer>
   <script src="./assets/site.js"></script>
+  <!-- NYE presale: only opens through the shared link -->
+  <dialog id="presale-dialog" aria-labelledby="presale-title">
+    <button class="presale-close" type="button" aria-label="Close">×</button>
+    <p class="eyebrow">Homesick presents</p>
+    <h2 id="presale-title">Friends &amp; Family<br>NYE 26/27</h2>
+    <p>Sign up for early ticket access.</p>
+    <form>
+      <label>Email address<input name="email" type="email" autocomplete="email" maxlength="254" placeholder="you@email.com" required></label>
+      <button type="submit">Get early access →</button>
+      <p class="presale-note">By signing up, you agree to receive emails about this event only. <a href="mailto:hello@homesickcreative.com">Contact us</a> to withdraw.</p>
+    </form>
+    <p role="status" aria-live="polite"></p>
+  </dialog>
+  <script src="./assets/presale.js"></script>
 </body>
 </html>
