@@ -20,14 +20,10 @@
 
   const dialog = document.querySelector('#presale-dialog');
 
-  if (
-    !dialog ||
-    new URLSearchParams(location.search).get('presale') !== 'true'
-  ) {
-    return;
+	// Check if the popup exists on the current page
+  if (!dialog) {
+       return;
   }
-
-
   /* ==========================================================
      02. Select the HTML elements
      ========================================================== */
@@ -43,7 +39,9 @@
      03. Automatically open the popup
      ========================================================== */
 
-  dialog.showModal();
+  setTimeout(() => {
+  	dialog.showModal();
+  }, 1200);
 
 
   /* ==========================================================
