@@ -102,16 +102,33 @@
 
       });
 
+	/* ======================================================
+	   07. Check the server response
+	   ====================================================== */
 
-      /* ======================================================
-         07. Check the server response
-         ====================================================== */
+	// Read the response returned by the backend
+	const responseText = await response.text();
 
-      if (!response.ok) {
-        throw new Error('Signup failed');
-      }
+	// Display the response in the browser console
+	console.log('HTTP status:', response.status);
+	console.log('Server response:', responseText);
 
+	// Check whether the request failed
+	if (!response.ok) {
 
+	  throw new Error(`Signup failed: HTTP ${response.status}`);
+
+	}
+
+	// Verify that the backend returned a successful registration
+	const data = JSON.parse(responseText);
+
+	if (data.success !== true) {
+
+	  throw new Error('Registration was not confirmed');
+
+	}
+	
       /* ======================================================
          08. Successful registration
          ====================================================== */
@@ -128,17 +145,20 @@
     }
 
 
-    /* ========================================================
-       09. Handle registration errors
-       ======================================================== */
+	/* ========================================================
+	   09. Handle registration errors
+	   ======================================================== */
 
-    catch {
+	catch (error) {
 
-      status.textContent =
-        'Unable to sign up right now. Please try again.';
+	  // Display the actual error in the developer console
+	  console.error('Presale registration error:', error);
 
-    }
+	  // Display a friendly message to the visitor
+	  status.textContent =
+	    'Unable to sign up right now. Please try again.';
 
+	}
 
     /* ========================================================
        10. Re-enable the signup button
