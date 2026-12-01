@@ -33,15 +33,46 @@
     </nav>
   </header>
   <main>
-    <!-- Hero: keep the image filename and extension exactly as shown. -->
-    <section class="about-hero" aria-labelledby="about-title">
-      <img class="about-hero-image" src="./assets/about/about-hero.png" alt="The three creatives behind Homesick Creative at the decks" fetchpriority="high">
-      <div class="about-hero-overlay" aria-hidden="true"></div>
-      <div class="about-hero-content">
-        <p class="about-eyebrow">HOMESICK CREATIVE</p>
-        <h1 id="about-title">THREE BROS.<br>ONE VISION.</h1>
-      </div>
-    </section>
+  
+  
+	<!-- ======================================================
+	     ABOUT — HERO VIDEO
+	     ====================================================== -->
+
+	<section class="about-hero" aria-labelledby="about-title">
+
+	  <!-- Background video -->
+	  <video
+	    class="about-hero-image"
+	    autoplay
+	    muted
+	    loop
+	    playsinline
+	    poster="./assets/about/about-hero.png"
+	    aria-hidden="true"
+	  >
+	    <source
+	      src="./assets/about/about-vid.mp4"
+	      type="video/mp4"
+	    >
+	  </video>
+
+	  <!-- Dark overlay for text readability -->
+	  <div class="about-hero-overlay" aria-hidden="true"></div>
+
+	  <!-- Hero text -->
+	  <div class="about-hero-content">
+	    <p class="about-eyebrow">HOMESICK CREATIVE</p>
+
+	    <h1 id="about-title">
+	      THREE BROS.<br>
+	      ONE VISION.
+	    </h1>
+	  </div>
+
+	</section>
+	    
+	    
     <!-- Introduction -->
     <section class="about-intro" aria-labelledby="intro-title">
       <div class="about-intro-label"><p>WHO WE ARE</p></div>
@@ -51,11 +82,15 @@
         <p>We're a mix of everything that inspires us — the sounds we listen to, the people we meet, the places we go, the moments we live and the cultures that shape us.</p>
       </div>
     </section>
+    
+    
     <!-- Manifesto -->
     <section class="about-statement" aria-labelledby="statement-title">
       <p class="about-statement-small">OUR APPROACH</p>
       <h2 id="statement-title">NOT JUST CONTENT.<br><em>STORIES.</em></h2>
     </section>
+    
+    
     <!-- Creative disciplines -->
     <section class="about-create" aria-label="What we create">
       <div class="about-section-heading"><p>WHAT WE CREATE</p><span>(01 — 04)</span></div>
@@ -66,11 +101,15 @@
         <div class="about-service"><span>04</span><h3>Culture &amp; Moments</h3></div>
       </div>
     </section>
+    
+    
     <!-- Philosophy -->
     <section class="about-philosophy" aria-labelledby="philosophy-title">
       <p>Sometimes it's a concert. Sometimes it's a portrait. Sometimes it's a DJ set, a night, a journey or simply a moment worth remembering.</p>
       <h2 id="philosophy-title">WE CREATE.<br>WE CAPTURE.<br>WE TELL STORIES.</h2>
     </section>
+    
+    
     <!-- Contact -->
     <section class="about-contact" aria-label="Start a project">
       <p>GOT SOMETHING IN MIND?</p>
@@ -81,6 +120,8 @@
     <p>HOMESICK CREATIVE © 2026</p>
     <p>MUSIC · PEOPLE · CULTURE · MOMENTS</p>
   </footer>
+  
+  
   <!-- Uses your existing menu and dark-mode handlers. -->
   <script src="./assets/site.js" defer></script>
 </body>
