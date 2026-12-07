@@ -271,14 +271,14 @@
    ========================================================== */
 
 .music-main {
-  width: 100%;
+  width: 80%;
   max-width: none;
   margin: 0;
   padding: 0;
 }
 
 .music-hero {
-  width: 100%;
+  width: 80%;
   max-width: none;
   display: flex;
   flex-direction: column;
@@ -291,12 +291,12 @@
 
 .music-hero-picture {
   display: block;
-  width: 100%;
+  width: 80%;
 }
 
 .music-hero-image {
   display: block;
-  width: 100%;
+  width: 80%;
   max-width: none;
   height: auto;
   margin: 0;
