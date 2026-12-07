@@ -7,7 +7,7 @@
   justify-content: center;
   align-items: flex-start;
   color: white;
-  background: linear-gradient(90deg,#000b,#0004),url("./music_pics/music-cover.jpg") center/cover,#161616;
+  background: linear-gradient(90deg,#000b,#0004),url("./music_pics/music-coverrr.jpg") center/cover,#161616;
 }
 
 .music-hero h1 {
@@ -54,7 +54,7 @@
 .music-session-image {
   min-height: 260px;
   aspect-ratio: 16/10;
-  background: url("./music_pics/music-cover.jpg") center/cover,linear-gradient(135deg,#252525,#214ee9);
+  background: url("./music_pics/music-coverrr.jpg") center/cover,linear-gradient(135deg,#252525,#214ee9);
 }
 
 .music-session-card h3,.music-artist h3 {
@@ -214,4 +214,53 @@
     gap: 1rem;
   }
 
+}
+
+
+/* ======================================================
+   ROTATING VINYL
+   ====================================================== */
+
+.vinyl-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 0;
+  background: transparent;
+}
+
+.vinyl-animation {
+  display: block;
+  width: 280px;
+  max-width: 80%;
+  height: auto;
+  animation: vinyl-spin 6s linear infinite;
+}
+
+/* Continuous clockwise rotation */
+
+@keyframes vinyl-spin {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Mobile version */
+
+@media (max-width: 768px) {
+  .vinyl-animation {
+    width: 180px;
+  }
+}
+
+/* Respect reduced-motion preferences */
+
+@media (prefers-reduced-motion: reduce) {
+  .vinyl-animation {
+    animation: none;
+  }
 }
