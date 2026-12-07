@@ -216,28 +216,48 @@
 
 }
 
-
 /* ======================================================
-   ROTATING VINYL
+   01. ANIMATED VINYL HERO
    ====================================================== */
+
+.music-hero {
+  width: 100%;
+  min-height: 85svh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-sizing: border-box;
+  padding: 2rem 5vw;
+  margin: 0;
+  background: var(--paper);
+  overflow: hidden;
+}
+
+
+/* Vinyl container */
 
 .vinyl-container {
   display: flex;
   justify-content: center;
   align-items: center;
-  padding: 40px 0;
-  background: transparent;
+  width: 100%;
 }
+
+
+/* Rotating HMSK vinyl */
 
 .vinyl-animation {
   display: block;
-  width: 280px;
-  max-width: 80%;
+  width: min(80vw, 75svh, 900px);
+  max-width: 100%;
   height: auto;
-  animation: vinyl-spin 6s linear infinite;
+  object-fit: contain;
+  transform-origin: center;
+  animation: vinyl-spin 8s linear infinite;
 }
 
-/* Continuous clockwise rotation */
+
+/* Continuous rotation */
 
 @keyframes vinyl-spin {
   from {
@@ -249,39 +269,19 @@
   }
 }
 
-/* Mobile version */
 
-@media (max-width: 768px) {
-  .vinyl-animation {
-    width: 180px;
-  }
-}
+/* ======================================================
+   02. STATIC PRESS KIT
+   ====================================================== */
 
-/* Respect reduced-motion preferences */
-
-@media (prefers-reduced-motion: reduce) {
-  .vinyl-animation {
-    animation: none;
-  }
-}
-
-/* ==========================================================
-   RESPONSIVE MUSIC HERO
-   ========================================================== */
-
-.music-hero {
-  width: 100%;
+.music-presskit {
   display: flex;
-  flex-direction: column;
   justify-content: center;
   align-items: center;
-  margin: 0;
-  padding: 0;
+  width: 100%;
+  padding: 2rem 0;
   background: var(--paper);
-  overflow: hidden;
 }
-
-/* Hero image container */
 
 .music-hero-picture {
   display: block;
@@ -289,28 +289,46 @@
   margin: 0 auto;
 }
 
-/* Hero image */
-
 .music-hero-image {
   display: block;
   width: 100%;
-  max-width: none;
   height: auto;
   margin: 0 auto;
 }
 
-/* ==========================================================
-   MOBILE VERSION
-   ========================================================== */
+
+/* ======================================================
+   03. MOBILE RESPONSIVENESS
+   ====================================================== */
 
 @media (max-width: 800px) {
+
+  .music-hero {
+    min-height: 75svh;
+    padding: 1rem 5vw;
+  }
+
+  .vinyl-animation {
+    width: min(90vw, 65svh);
+  }
 
   .music-hero-picture {
     width: 100%;
   }
 
-  .music-hero-image {
-    width: 100%;
+  .music-presskit {
+    padding: 0;
+  }
+
+}
+
+
+/* Accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .vinyl-animation {
+    animation: none;
   }
 
 }
