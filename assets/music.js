@@ -119,3 +119,35 @@ if (document.readyState === "loading") {
   displayMixes();
 
 }
+
+
+/* ======================================================
+   PRESS KIT SCROLL ANIMATION
+   ====================================================== */
+
+const presskit = document.querySelector(".music-presskit");
+
+if (
+  presskit &&
+  "IntersectionObserver" in window &&
+  !window.matchMedia("(prefers-reduced-motion: reduce)").matches
+) {
+  presskit.classList.add("reveal-pending");
+
+  const observer = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("is-visible");
+          entry.target.classList.remove("reveal-pending");
+          observer.unobserve(entry.target);
+        }
+      });
+    },
+    {
+      threshold: 0.15
+    }
+  );
+
+  observer.observe(presskit);
+}
