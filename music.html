@@ -58,20 +58,30 @@
   </header>
   <main class="music-main" id="top">
   
-   <!-- Hero: add assets/music_pics/music-cover.jpg to use your own photo. -->
 <!-- ======================================================
      MUSIC HERO / HOMESICK CREATIVE PRESS KIT
      ====================================================== -->
 
 <section class="music-hero">
 
-  <!-- Main hero image -->
-  <img
-    class="music-hero-image"
-    src="./assets/music_pics/musicherooo.jpg"
-    alt="Homesick Creative — Sounding like home. Global DJ collective."
-    fetchpriority="high"
-  >
+  <!-- Responsive hero image -->
+  <picture class="music-hero-picture">
+
+    <!-- Mobile version -->
+    <source
+      media="(max-width: 800px)"
+      srcset="./assets/music_pics/musicherooo.jpg"
+    >
+
+    <!-- Desktop version -->
+    <img
+      class="music-hero-image"
+      src="./assets/music_pics/music-hero-desktop.png"
+      alt="Homesick Creative — Sounding like home. Global DJ collective."
+      fetchpriority="high"
+    >
+
+  </picture>
 
   <!-- Animated vinyl -->
   <div class="vinyl-container">
