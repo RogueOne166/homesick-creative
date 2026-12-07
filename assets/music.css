@@ -265,23 +265,15 @@
   }
 }
 
-
 /* ==========================================================
    RESPONSIVE MUSIC HERO
    ========================================================== */
 
-.music-main {
-  width: 100%;
-  max-width: none;
-  margin: 0;
-  padding: 0;
-}
-
 .music-hero {
   width: 100%;
-  max-width: none;
   display: flex;
   flex-direction: column;
+  justify-content: center;
   align-items: center;
   margin: 0;
   padding: 0;
@@ -289,15 +281,36 @@
   overflow: hidden;
 }
 
+/* Hero image container */
+
 .music-hero-picture {
   display: block;
   width: 80%;
+  margin: 0 auto;
 }
+
+/* Hero image */
 
 .music-hero-image {
   display: block;
-  width: 80%;
+  width: 100%;
   max-width: none;
   height: auto;
-  margin: 0;
+  margin: 0 auto;
+}
+
+/* ==========================================================
+   MOBILE VERSION
+   ========================================================== */
+
+@media (max-width: 800px) {
+
+  .music-hero-picture {
+    width: 100%;
+  }
+
+  .music-hero-image {
+    width: 100%;
+  }
+
 }
