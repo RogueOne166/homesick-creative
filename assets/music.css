@@ -279,23 +279,37 @@
   justify-content: center;
   align-items: center;
   width: 100%;
+  max-width: none;
   padding: 2rem 0;
   background: var(--paper);
 }
 
 .music-hero-picture {
   display: block;
-  width: 100%;
+  width: 85%;
+  max-width: none;
   margin: 0 auto;
 }
 
 .music-hero-image {
   display: block;
   width: 100%;
+  max-width: none;
   height: auto;
   margin: 0 auto;
 }
 
+/* Mobile version */
+
+@media (max-width: 800px) {
+  .music-hero-picture {
+    width: 100%;
+  }
+
+  .music-presskit {
+    padding: 0;
+  }
+}
 
 /* ======================================================
    03. MOBILE RESPONSIVENESS
