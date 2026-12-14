@@ -1,3 +1,6 @@
+
+    
+  
 /* ==========================================================
    NYE PRESALE POPUP — FROSTED GLASS EFFECT
    Isolated from the main stylesheet
@@ -9,18 +12,21 @@
    ========================================================== */
 
 #presale-dialog {
-  width: min(440px, calc(100% - 32px));
+  box-sizing: border-box;
+  width: min(520px, calc(100% - 32px));
   max-height: 90dvh;
   overflow: auto;
 
-  padding: 36px 28px;
+  padding: 48px 36px;
 
   /* Border and rounded corners */
   border: 1px solid #ffffff55;
   border-radius: 20px;
 
-  /* Transparent background */
-  background: rgba(15, 15, 15, 0.38);
+  /* Venue photo with a dark overlay */
+  background: linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)),
+              url("./la-planque.webp") center / cover no-repeat;
+  background-color: #111;
   color: white;
 
   /* Frosted glass effect */
@@ -123,53 +129,4 @@
 }
 
 
-/* ==========================================================
-   08. Additional information and privacy notice
-   ========================================================== */
 
-#presale-dialog .presale-note {
-  font-size: 0.75rem;
-  line-height: 1.5;
-  color: #eee;
-}
-
-#presale-dialog a {
-  text-decoration: underline;
-}
-
-
-/* ==========================================================
-   09. Popup entrance animation
-   ========================================================== */
-
-#presale-dialog[open] {
-  animation: presale-in 0.35s ease both;
-}
-
-@keyframes presale-in {
-
-  from {
-    opacity: 0;
-    transform: translateY(12px);
-  }
-
-  to {
-    opacity: 1;
-    transform: none;
-  }
-
-}
-
-
-/* ==========================================================
-   10. Accessibility — reduced motion
-   Disables animations for users who prefer reduced motion
-   ========================================================== */
-
-@media (prefers-reduced-motion: reduce) {
-
-  #presale-dialog[open] {
-    animation: none;
-  }
-
-}
