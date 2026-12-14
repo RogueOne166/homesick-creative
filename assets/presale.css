@@ -118,14 +118,11 @@
    ========================================================== */
 
 #presale-dialog form button {
-  background: white;
-  color: #111;
-
-  border-radius: 8px;
-
-  justify-content: center;
+    background: white;
+    color: #111;
+    border-radius: 8px;
+    justify-content: center;
 }
-
 
 /* ==========================================================
    08. Additional information and privacy notice
