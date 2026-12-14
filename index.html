@@ -4,237 +4,561 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="description" content="Homesick Creative — photography, video production, social content and music." />
+
   <title>Homesick Creative — Content that feels like you</title>
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+
   <link rel="stylesheet" href="./assets/styles.css" />
   <link rel="stylesheet" href="./assets/presale.css">
 </head>
+
 <body>
+
+<!-- ======================================================
+     HEADER
+======================================================= -->
+
 <header class="site-header">
 
-	  <!-- Logo -->
-	  <a
-	    class="logo-link"
-	    href="#top"
-	    aria-label="Homesick Creative home"
-	  >
-	    <img
-	      class="site-logo"
-	      src="./assets/logo-homesick-white-HD.png"
-	      alt="Homesick Creative"
-	    >
-	  </a>
+  <!-- Logo -->
+  <a
+    class="logo-link"
+    href="#top"
+    aria-label="Homesick Creative home"
+  >
+    <img
+      class="site-logo"
+      src="./assets/logo-homesick-white-HD.png"
+      alt="Homesick Creative"
+    >
+  </a>
 
+  <!-- Mobile menu button -->
+  <button
+    class="menu-toggle"
+    aria-expanded="false"
+    aria-controls="main-nav"
+  >
+    Menu
+  </button>
 
-	  <!-- Mobile menu button -->
-	  <button
-	    class="menu-toggle"
-	    aria-expanded="false"
-	    aria-controls="main-nav"
-	  >
-	    Menu
-	  </button>
+  <!-- Navigation -->
+  <nav id="main-nav" aria-label="Main navigation">
 
+    <a href="#work">Work</a>
 
-	  <!-- Navigation -->
-	  <nav id="main-nav" aria-label="Main navigation">
+    <a href="#services">Services</a>
 
-	    <a href="#work">Work</a>
+    <a href="./music.html">Music</a>
 
-	    <a href="#services">Services</a>
-	    
-	      <!-- Music page -->
-  	   <a href="./music.html">Music</a>
+    <a href="#packages">Packages</a>
 
-	    <a href="#packages">Packages</a>
+    <a href="./about.html">About</a>
 
-	    <!-- Separate About page -->
-	    <a href="./about.html">About</a>
+    <!-- Dark mode -->
+    <button
+      class="theme-toggle"
+      type="button"
+      aria-label="Switch to dark mode"
+    >
+      <span class="theme-icon">☾</span>
+    </button>
 
+    <!-- Contact -->
+    <a class="nav-cta" href="#contact">
+      Start a project
+    </a>
 
-	    <!-- Dark mode -->
-	    <button
-	      class="theme-toggle"
-	      type="button"
-	      aria-label="Switch to dark mode"
-	    >
-	      <span class="theme-icon">☾</span>
-	    </button>
-
-
-	    <!-- Contact -->
-	    <a class="nav-cta" href="#contact">
-	      Start a project
-	    </a>
-
-	  </nav>
+  </nav>
 
 </header>
-  <main id="top">
+
+<main id="top">
 
 <!-- ======================================================
      HERO / WEBSITE ENTRANCE
-     Full-screen background video
+     Full-screen background image
 ======================================================= -->
 
-	<section class="video-hero">
+<section class="video-hero">
 
-	  <!-- Background video -->
-	  <img class="hero-video" src="./assets/planque.webp" alt="La Planque × HMSK Creative" fetchpriority="high">
-
-	  <!-- Dark overlay -->
-	  <div class="hero-video-overlay"></div>
-
-	  <!-- Content over the video -->
-	  <div class="hero-video-content">
-
-	    <p class="hero-eyebrow">
-	      Independent creative studio · 2026
-	    </p>
-
-	    <p class="hero-intro">
-	      Photography · Video · Social Content · Music
-	    </p>
-
-	    <a class="hero-scroll" href="#work">
-	      Discover our work
-	      <span>↓</span>
-	    </a>
-
-	  </div>
-
-	</section>
-
-    <section class="marquee" aria-label="Homesick Creative services">
-      <div>PHOTOGRAPHY <i>✦</i> VIDEO PRODUCTION <i>✦</i> SOCIAL CONTENT <i>✦</i> MUSIC <i>✦</i></div>
-    </section>
-
-    <section class="work" id="work">
-      <div class="section-heading"><p class="eyebrow">Selected work</p><h2>Made to be<br><em>remembered.</em></h2></div>
-	<div class="work-grid">
-
-	  <!-- Events -->
-	  <a
-	    class="project project-main"
-	    href="./gallery.html?category=events"
-	    aria-label="Open the Events gallery"
-	  >
-	    <div
-	      class="visual"
-	      style="background-image: url('./assets/event_pics/event-cover.jpg');"
-	    >
-	      <span class="view-project">View gallery ↗</span>
-	  </div>
-
-    <p>
-      <b>Events</b>
-      <span>Event photography</span>
-    </p>
-  </a>
-
-  <!-- Music -->
-  <a
-     class="project"
-     href="./gallery.html?category=music"
-     aria-label="Open the Music gallery"
-   >
-
-      <div
-	    class="visual"
-	    style="background-image: url('./assets/music_pics/musicherooo.jpg');"
-	  >
-	    <span class="view-project">View gallery ↗</span>
-	  </div>
-
-	  <p>
-	    <b>Music</b>
-	    <span>DJ sessions &amp; music culture</span>
-	  </p>
-
-    </a>
-    
-    
-    
-  <!-- Lifestyle -->
-  <a
-    class="project"
-    href="./gallery.html?category=lifestyle"
-    aria-label="Open the Lifestyle gallery"
+  <!-- Background image -->
+  <img
+    class="hero-video"
+    src="./assets/planque.webp"
+    alt="La Planque × HMSK Creative"
+    fetchpriority="high"
   >
-    <div
-      class="visual"
-      style="background-image: url('./assets/lifestyle_pics/lifestyle-cover.jpg');"
+
+  <!-- Dark overlay -->
+  <div class="hero-video-overlay"></div>
+
+  <!-- Hero content -->
+  <div class="hero-video-content">
+
+    <p class="hero-eyebrow">
+      Independent creative studio · 2026
+    </p>
+
+    <p class="hero-intro">
+      Photography · Video · Social Content · Music
+    </p>
+
+    <a class="hero-scroll" href="#work">
+      Discover our work
+      <span>↓</span>
+    </a>
+
+  </div>
+
+</section>
+
+<!-- ======================================================
+     MARQUEE
+======================================================= -->
+
+<section class="marquee" aria-label="Homesick Creative services">
+  <div>
+    PHOTOGRAPHY <i>✦</i>
+    VIDEO PRODUCTION <i>✦</i>
+    SOCIAL CONTENT <i>✦</i>
+    MUSIC <i>✦</i>
+  </div>
+</section>
+
+<!-- ======================================================
+     SELECTED WORK
+======================================================= -->
+
+<section class="work" id="work">
+
+  <div class="section-heading">
+    <p class="eyebrow">Selected work</p>
+    <h2>Made to be<br><em>remembered.</em></h2>
+  </div>
+
+  <div class="work-grid">
+
+    <!-- Events -->
+    <a
+      class="project project-main"
+      href="./gallery.html?category=events"
+      aria-label="Open the Events gallery"
     >
-      <span class="view-project">View gallery ↗</span>
+      <div
+        class="visual"
+        style="background-image: url('./assets/event_pics/event-cover.jpg');"
+      >
+        <span class="view-project">View gallery ↗</span>
+      </div>
+
+      <p>
+        <b>Events</b>
+        <span>Event photography</span>
+      </p>
+    </a>
+
+    <!-- Music -->
+    <a
+      class="project"
+      href="./gallery.html?category=music"
+      aria-label="Open the Music gallery"
+    >
+      <div
+        class="visual"
+        style="background-image: url('./assets/music_pics/musicherooo.jpg');"
+      >
+        <span class="view-project">View gallery ↗</span>
+      </div>
+
+      <p>
+        <b>Music</b>
+        <span>DJ sessions &amp; music culture</span>
+      </p>
+    </a>
+
+    <!-- Lifestyle -->
+    <a
+      class="project"
+      href="./gallery.html?category=lifestyle"
+      aria-label="Open the Lifestyle gallery"
+    >
+      <div
+        class="visual"
+        style="background-image: url('./assets/lifestyle_pics/lifestyle-cover.jpg');"
+      >
+        <span class="view-project">View gallery ↗</span>
+      </div>
+
+      <p>
+        <b>Lifestyle</b>
+        <span>Lifestyle content</span>
+      </p>
+    </a>
+
+  </div>
+
+</section>
+
+<!-- ======================================================
+     SERVICES
+======================================================= -->
+
+<section class="services" id="services">
+
+  <div>
+    <p class="eyebrow">What we do</p>
+    <h2>One crew.<br>Every format.</h2>
+  </div>
+
+  <ol>
+
+    <li>
+      <span>01</span>
+      <h3>Photography</h3>
+      <p>
+        Editorial, lifestyle, product and brand imagery shaped around your identity.
+      </p>
+    </li>
+
+    <li>
+      <span>02</span>
+      <h3>Video production</h3>
+      <p>
+        From a strong concept to the final cut: campaign films, reels and aftermovies.
+      </p>
+    </li>
+
+    <li>
+      <span>03</span>
+      <h3>Social content</h3>
+      <p>
+        Scroll-stopping photo and video content designed for the platforms you use.
+      </p>
+    </li>
+
+    <li>
+      <span>04</span>
+      <h3>Music</h3>
+      <p>
+        Since Mauritius is a melting spot of cultures our music blend global styles with island influences.
+      </p>
+    </li>
+
+  </ol>
+
+</section>
+
+<!-- ======================================================
+     CREATIVE PACKAGES
+======================================================= -->
+
+<section class="packages" id="packages">
+
+  <div class="packages-head">
+
+    <div>
+      <p class="eyebrow">Creative packages</p>
+      <h2>Choose your<br><em>starting point.</em></h2>
     </div>
 
     <p>
-      <b>Lifestyle</b>
-      <span>Lifestyle content</span>
+      Every project is different. These packages keep the process simple, and can be tailored to your goals.
     </p>
+
+  </div>
+
+  <div class="package-grid">
+
+    <!-- Snapshot -->
+    <article class="package-card">
+
+      <p class="number">01</p>
+
+      <h3>The Snapshot</h3>
+
+      <p class="price">From €290</p>
+
+      <p class="best-for">
+        For a quick, focused content refresh.
+      </p>
+
+      <ul>
+        <li>1.5-hour shoot</li>
+        <li>20 edited photographs</li>
+        <li>1 location</li>
+        <li>7-day delivery</li>
+      </ul>
+
+      <a href="#contact" data-package="The Snapshot">
+        Choose Snapshot <span>↗</span>
+      </a>
+
+    </article>
+
+    <!-- Story -->
+    <article class="package-card featured">
+
+      <p class="tag">Most popular</p>
+
+      <p class="number">02</p>
+
+      <h3>The Story</h3>
+
+      <p class="price">From €590</p>
+
+      <p class="best-for">
+        For brands ready to show more personality.
+      </p>
+
+      <ul>
+        <li>Half-day production</li>
+        <li>35 edited photographs</li>
+        <li>3 short-form videos</li>
+        <li>Creative direction</li>
+      </ul>
+
+      <a href="#contact" data-package="The Story">
+        Choose Story <span>↗</span>
+      </a>
+
+    </article>
+
+    <!-- Takeover -->
+    <article class="package-card dark">
+
+      <p class="number">03</p>
+
+      <h3>The Takeover</h3>
+
+      <p class="price">From €990</p>
+
+      <p class="best-for">
+        For launches, campaigns and big moments.
+      </p>
+
+      <ul>
+        <li>Full-day production</li>
+        <li>60 edited photographs</li>
+        <li>1 campaign film + 5 reels</li>
+        <li>Strategy &amp; creative direction</li>
+      </ul>
+
+      <a href="#contact" data-package="The Takeover">
+        Choose Takeover <span>↗</span>
+      </a>
+
+    </article>
+
+  </div>
+
+  <p class="pricing-note">
+    Need event coverage or something custom?
+    <a href="#contact">Tell us what you’re planning.</a>
+  </p>
+
+</section>
+
+<!-- ======================================================
+     CONTACT
+======================================================= -->
+
+<section class="contact" id="contact">
+
+  <div class="contact-copy">
+
+    <p class="eyebrow">Start a project</p>
+
+    <h2>
+      Let’s make<br>
+      something <em>worth sharing.</em>
+    </h2>
+
+    <p>
+      Tell us what you have in mind. We’ll come back with availability, ideas and a clear quote.
+    </p>
+
+    <div class="contact-links">
+
+      <a href="mailto:hello@homesickcreative.com">
+        Email ↗
+      </a>
+
+      <a href="https://wa.me/" target="_blank" rel="noreferrer">
+        WhatsApp ↗
+      </a>
+
+      <a
+        href="https://instagram.com/homesickcreative"
+        target="_blank"
+        rel="noreferrer"
+      >
+        Instagram ↗
+      </a>
+
+    </div>
+
+  </div>
+
+  <form id="booking-form">
+
+    <label>
+      Name
+      <input
+        required
+        name="name"
+        autocomplete="name"
+        placeholder="Your name"
+      />
+    </label>
+
+    <label>
+      Email
+      <input
+        required
+        type="email"
+        name="email"
+        autocomplete="email"
+        placeholder="you@email.com"
+      />
+    </label>
+
+    <label>
+      What do you need?
+
+      <select name="service">
+        <option>Photography</option>
+        <option>Video production</option>
+        <option>Social media content</option>
+        <option>Event coverage</option>
+        <option>DJ booking</option>
+        <option>Music collaboration</option>
+        <option>A custom package</option>
+      </select>
+    </label>
+
+    <label>
+      Selected package
+
+      <select name="package" id="package-select">
+        <option>Not sure yet</option>
+        <option>The Snapshot</option>
+        <option>The Story</option>
+        <option>The Takeover</option>
+      </select>
+    </label>
+
+    <label>
+      Tell us about the project
+
+      <textarea
+        required
+        name="details"
+        rows="4"
+        placeholder="Date, location, idea and anything we should know..."
+      ></textarea>
+    </label>
+
+    <button type="submit">
+      Send project enquiry <span>↗</span>
+    </button>
+
+    <p
+      class="form-status"
+      role="status"
+      aria-live="polite"
+    ></p>
+
+  </form>
+
+</section>
+
+</main>
+
+<!-- ======================================================
+     FOOTER
+======================================================= -->
+
+<footer>
+
+  <a
+    class="logo-link"
+    href="#top"
+    aria-label="Homesick Creative home"
+  >
+    <img
+      class="site-logo"
+      src="./assets/logo-homesick-white-HD.png"
+      alt="Homesick Creative"
+    >
   </a>
 
-</div>
+  <p>Creative work, wherever the story takes us.</p>
 
-    </section>
+  <p>© 2026 Homesick Creative</p>
 
-    <section class="services" id="services">
-      <div><p class="eyebrow">What we do</p><h2>One crew.<br>Every format.</h2></div>
-      <ol>
-        <li><span>01</span><h3>Photography</h3><p>Editorial, lifestyle, product and brand imagery shaped around your identity.</p></li>
-        <li><span>02</span><h3>Video production</h3><p>From a strong concept to the final cut: campaign films, reels and aftermovies.</p></li>
-        <li><span>03</span><h3>Social content</h3><p>Scroll-stopping photo and video content designed for the platforms you use.</p></li>
-        <li><span>04</span><h3>Music</h3><p>Since Mauritius is a melting spot of cultures our music blend global styles with island influences.</p></li>
-      </ol>
-    </section>
+</footer>
 
-    <section class="packages" id="packages">
-      <div class="packages-head"><div><p class="eyebrow">Creative packages</p><h2>Choose your<br><em>starting point.</em></h2></div><p>Every project is different. These packages keep the process simple, and can be tailored to your goals.</p></div>
-      <div class="package-grid">
-        <article class="package-card"><p class="number">01</p><h3>The Snapshot</h3><p class="price">From €290</p><p class="best-for">For a quick, focused content refresh.</p><ul><li>1.5-hour shoot</li><li>20 edited photographs</li><li>1 location</li><li>7-day delivery</li></ul><a href="#contact" data-package="The Snapshot">Choose Snapshot <span>↗</span></a></article>
-        <article class="package-card featured"><p class="tag">Most popular</p><p class="number">02</p><h3>The Story</h3><p class="price">From €590</p><p class="best-for">For brands ready to show more personality.</p><ul><li>Half-day production</li><li>35 edited photographs</li><li>3 short-form videos</li><li>Creative direction</li></ul><a href="#contact" data-package="The Story">Choose Story <span>↗</span></a></article>
-        <article class="package-card dark"><p class="number">03</p><h3>The Takeover</h3><p class="price">From €990</p><p class="best-for">For launches, campaigns and big moments.</p><ul><li>Full-day production</li><li>60 edited photographs</li><li>1 campaign film + 5 reels</li><li>Strategy & creative direction</li></ul><a href="#contact" data-package="The Takeover">Choose Takeover <span>↗</span></a></article>
-      </div>
-      <p class="pricing-note">Need event coverage or something custom? <a href="#contact">Tell us what you’re planning.</a></p>
-    </section>
+<script src="./assets/site.js"></script>
 
-    <section class="contact" id="contact">
-      <div class="contact-copy"><p class="eyebrow">Start a project</p><h2>Let’s make<br>something <em>worth sharing.</em></h2><p>Tell us what you have in mind. We’ll come back with availability, ideas and a clear quote.</p><div class="contact-links"><a href="mailto:hello@homesickcreative.com">Email ↗</a><a href="https://wa.me/" target="_blank" rel="noreferrer">WhatsApp ↗</a><a href="https://instagram.com/homesickcreative" target="_blank" rel="noreferrer">Instagram ↗</a></div></div>
-      <form id="booking-form">
-        <label>Name<input required name="name" autocomplete="name" placeholder="Your name" /></label>
-        <label>Email<input required type="email" name="email" autocomplete="email" placeholder="you@email.com" /></label>
-        <label>What do you need?<select name="service"><option>Photography</option><option>Video production</option><option>Social media content</option><option>Event coverage</option><option>DJ booking</option><option>Music collaboration</option><option>A custom package</option></select></label>
-        <label>Selected package<select name="package" id="package-select"><option>Not sure yet</option><option>The Snapshot</option><option>The Story</option><option>The Takeover</option></select></label>
-        <label>Tell us about the project<textarea required name="details" rows="4" placeholder="Date, location, idea and anything we should know..."></textarea></label>
-        <button type="submit">Send project enquiry <span>↗</span></button>
-        <p class="form-status" role="status" aria-live="polite"></p>
-      </form>
-    </section>
-  </main>
+<!-- ======================================================
+     NYE PRESALE POP-UP
+======================================================= -->
 
-  <footer>
-    <a class="logo-link" href="#top" aria-label="Homesick Creative home">
-      <img class="site-logo" src="./assets/logo-homesick-white-HD.png" alt="Homesick Creative">
-    </a>
-    <p>Creative work, wherever the story takes us.</p>
-    <p>© 2026 Homesick Creative</p>
-  </footer>
-  <script src="./assets/site.js"></script>
-  <!-- NYE presale: only opens through the shared link -->
-  <dialog id="presale-dialog" aria-labelledby="presale-title">
-    <button class="presale-close" type="button" aria-label="Close">×</button>
-    <p class="eyebrow">Homesick presents</p>
-    <h2 id="presale-title">Friends &amp; Family<br>NYE 26/27</h2>
-    <p>Sign up for early ticket access.</p>
-    <form>
-      <label>Email address<input name="email" type="email" autocomplete="email" maxlength="254" placeholder="you@email.com" required></label>
-      <button type="submit">Get early access →</button>
-      <p class="presale-note">By signing up, you agree to receive emails about this event only. <a href="mailto:hello@homesickcreative.com">Contact us</a> to withdraw.</p>
-    </form>
-    <p role="status" aria-live="polite"></p>
-  </dialog>
-  <script src="./assets/presale.js"></script>
+<dialog id="presale-dialog" aria-labelledby="presale-title">
+
+  <button
+    class="presale-close"
+    type="button"
+    aria-label="Close"
+  >
+    ×
+  </button>
+
+  <p class="eyebrow">Homesick presents</p>
+
+  <h2 id="presale-title">
+    Friends &amp; Family<br>NYE 26/27
+  </h2>
+
+  <p>Sign up for early ticket access.</p>
+
+  <form>
+
+    <label>
+      Email address
+
+      <input
+        name="email"
+        type="email"
+        autocomplete="email"
+        maxlength="254"
+        placeholder="you@email.com"
+        required
+      >
+    </label>
+
+    <button type="submit">
+      Get early access →
+    </button>
+
+    <p class="presale-note">
+      By signing up, you agree to receive emails about this event only.
+      <a href="mailto:hello@homesickcreative.com">Contact us</a>
+      to withdraw.
+    </p>
+
+  </form>
+
+  <p role="status" aria-live="polite"></p>
+
+</dialog>
+
+<script src="./assets/presale.js"></script>
+
 </body>
 </html>
